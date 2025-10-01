@@ -1,0 +1,15 @@
+{
+    "name": "soluciones_web/jhonatan",
+    "description": "soluciones web",
+    "autoload": {
+        "psr-4": {
+            "SolucionesWeb\\Jhonatan\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "jhonatan ñaupari farfan"
+        }
+    ],
+    "require": {}
+}
